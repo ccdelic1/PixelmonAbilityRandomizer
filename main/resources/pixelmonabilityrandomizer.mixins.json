@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.pixelmon.abilityrandomizer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinPokemonAbility",
+    "MixinWikiMainStrategy",
+    "MixinChooseStarterScreen",
+    "MixinPixelmonClientData",
+    "MixinAbilityCapsuleItem",
+    "MixinAbilityPatchItem"
+  ],
+  "client": [
+    "ClientBattleManagerAccessor",
+    "MixinOpponentElement"
+  ],
+  "server": []
+}
